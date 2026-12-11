@@ -12,7 +12,7 @@ I generally make cool stuff once in a blue moon (if I feel like it too); code is
  - **[MASL](https://github.com/artdoesstuff/MASL)** 0.6.1
    - _A scripting language designed for motion graphics and animation_
     
-- **[Melovio Studio](https://github.com/artdoesstuff/Melovio-Studio** 1.1.1
+- **[Melovio Studio](https://github.com/artdoesstuff/Melovio-Studio)** 1.1.1
   - _Full DAW, programmatic animation, and vocal synthesiser software for Wauvio_
  
 - **[Wauvio-CPP](https://github.com/artdoesstuff/Wauvio-CPP)** 2.11.0
